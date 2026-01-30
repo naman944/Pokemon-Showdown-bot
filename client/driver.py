@@ -113,7 +113,8 @@ async def main(log=False):
 
     if log:
         # for battle_tag, battle in player1.battles.items():
-        #     print(battle_tag, battle.won)
+           
+        # print(battle_tag, battle.won)
 
         print(sum([x.won for x in player1.battles.values() if x is not None]) / len(player1.battles))
 
